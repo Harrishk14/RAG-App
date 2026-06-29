@@ -1,0 +1,400 @@
+/* ================================
+   Google Font
+================================ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+html,
+body,
+[class*="css"] {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* ================================
+   Background
+================================ */
+
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #1d2671 0%,
+        #4b6cb7 45%,
+        #182848 100%
+    );
+    background-attachment: fixed;
+}
+
+
+/* ================================
+   Remove Streamlit Header/Footer
+================================ */
+
+header {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+#MainMenu {
+    visibility: hidden;
+}
+
+
+/* ================================
+   Main Container
+================================ */
+
+.block-container {
+
+    padding-top: 2rem;
+
+    padding-bottom: 2rem;
+
+    max-width: 1000px;
+
+}
+
+
+/* ================================
+   Glass Card
+================================ */
+
+.glass-card {
+
+    background: rgba(255,255,255,0.12);
+
+    backdrop-filter: blur(18px);
+
+    -webkit-backdrop-filter: blur(18px);
+
+    border-radius: 25px;
+
+    border: 1px solid rgba(255,255,255,0.18);
+
+    padding: 25px;
+
+    box-shadow:
+
+        0 8px 32px rgba(0,0,0,0.25);
+
+}
+
+
+/* ================================
+   Title
+================================ */
+
+.main-title{
+
+    text-align:center;
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:white;
+
+    margin-bottom:20px;
+
+}
+
+
+.subtitle{
+
+    text-align:center;
+
+    color:#d9e7ff;
+
+    font-size:18px;
+
+    margin-bottom:40px;
+
+}
+
+
+/* ================================
+   File Uploader
+================================ */
+
+[data-testid="stFileUploader"]{
+
+    background:rgba(255,255,255,.08);
+
+    border:2px dashed rgba(255,255,255,.35);
+
+    border-radius:20px;
+
+    padding:20px;
+
+    backdrop-filter:blur(15px);
+
+}
+
+
+[data-testid="stFileUploader"] label{
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+
+/* ================================
+   Text Input
+================================ */
+
+.stTextInput input{
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+
+    border-radius:18px;
+
+    border:1px solid rgba(255,255,255,.2);
+
+    padding:14px;
+
+    font-size:16px;
+
+}
+
+
+.stTextInput input::placeholder{
+
+    color:#d0d8ef;
+
+}
+
+
+.stTextInput input:focus{
+
+    border:1px solid #7cc7ff;
+
+    box-shadow:0 0 15px rgba(124,199,255,.6);
+
+}
+
+
+/* ================================
+   Buttons
+================================ */
+
+.stButton>button{
+
+    width:100%;
+
+    background:linear-gradient(
+        135deg,
+        #4facfe,
+        #00f2fe
+    );
+
+    color:white;
+
+    border:none;
+
+    border-radius:18px;
+
+    height:50px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+
+.stButton>button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+
+}
+
+
+/* ================================
+   Success Message
+================================ */
+
+.stSuccess{
+
+    border-radius:18px;
+
+    background:rgba(46,204,113,.18);
+
+    color:white;
+
+    border:1px solid rgba(46,204,113,.4);
+
+}
+
+
+/* ================================
+   Error Message
+================================ */
+
+.stError{
+
+    border-radius:18px;
+
+}
+
+
+/* ================================
+   Spinner
+================================ */
+
+.stSpinner{
+
+    color:white;
+
+}
+
+
+/* ================================
+   Chat Messages
+================================ */
+
+[data-testid="stChatMessage"]{
+
+    background:rgba(255,255,255,.10);
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.18);
+
+    padding:18px;
+
+    backdrop-filter:blur(15px);
+
+    margin-bottom:15px;
+
+}
+
+
+[data-testid="stChatMessageContent"]{
+
+    color:white;
+
+    font-size:16px;
+
+    line-height:1.8;
+
+}
+
+
+/* ================================
+   Sidebar
+================================ */
+
+section[data-testid="stSidebar"]{
+
+    background:rgba(255,255,255,.10);
+
+    backdrop-filter:blur(18px);
+
+}
+
+
+section[data-testid="stSidebar"] *{
+
+    color:white;
+
+}
+
+
+/* ================================
+   Scrollbar
+================================ */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+
+::-webkit-scrollbar-thumb{
+
+    background:#6ca6ff;
+
+    border-radius:20px;
+
+}
+
+
+::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+
+/* ================================
+   Markdown
+================================ */
+
+p,
+span,
+li,
+h1,
+h2,
+h3,
+h4,
+h5{
+
+    color:white;
+
+}
+
+
+/* ================================
+   Divider
+================================ */
+
+hr{
+
+    border:1px solid rgba(255,255,255,.15);
+
+}
+
+
+/* ================================
+   Fade Animation
+================================ */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+.glass-card{
+
+    animation:fadeIn .6s ease;
+
+}
